@@ -1,0 +1,16 @@
+NAQLA 1.0.0 — GNU GPL version 3 only. No Chess.com brand assets are used.
+
+Stockfish.js 19.0.1, by Nathan Rugg and the Stockfish contributors
+License: GNU General Public License v3
+https://github.com/nmrugg/stockfish.js
+The unmodified files stockfish-19-lite-single.js and .wasm are bundled locally.
+Full GPL text: COPYING-Stockfish.txt in each built distribution.
+Exact upstream revision and corresponding source archive: see vendor/README.txt.
+Build upstream from source using the upstream README and build.js (Emscripten required).
+
+chess.js 1.4.0, copyright Jeff Hlywa and contributors
+License: BSD-2-Clause; see LICENSE-chess.js.txt in each distribution.
+https://github.com/jhlywa/chess.js
+
+All UI code, piece drawings, board styling and icons in this project are original.
+Naqla is an independent project, not affiliated with or endorsed by Chess.com.

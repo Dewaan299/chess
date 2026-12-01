@@ -1,0 +1,27 @@
+{
+  "id": "./",
+  "name": "نقلة — مراجعة الشطرنج",
+  "short_name": "نقلة",
+  "lang": "ar",
+  "dir": "rtl",
+  "description": "تحليل مباريات الشطرنج محليًا بمحرك Stockfish",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f5f3",
+  "theme_color": "#152d40",
+  "icons": [
+    {
+      "src": "icons/192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
